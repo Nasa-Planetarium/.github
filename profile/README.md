@@ -7,6 +7,8 @@ A global burning-activity calendar powered by MODIS–VIIRS harmonization.
 
 NASA Space Apps Challenge 2026 · Seoul · Challenge: *Harmonization of MODIS and VIIRS Hot Spots*
 
+🏆 **Data Excellence Recognition** · NASA Space Apps Challenge Seoul 2026
+
 [**▶ Live app**](https://emberline-9sd.pages.dev/en/calendar/) ·
 [**Slides (PDF)**](https://github.com/Nasa-Planetarium/nasa-planetarium.github.io/blob/main/Planetarium_%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C.pdf) ·
 [**Models & dataset**](https://github.com/Nasa-Planetarium/Planetarium-AI) ·
